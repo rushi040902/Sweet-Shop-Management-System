@@ -1,0 +1,29 @@
+.App {
+    min-height: 100vh;
+    background-color: #f8f9fa;
+  }
+  
+  .hero-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+  }
+  
+  .sweet-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+  }
+  
+  .sweet-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  }
+  
+  .sweet-card img {
+    height: 200px;
+    object-fit: cover;
+  }

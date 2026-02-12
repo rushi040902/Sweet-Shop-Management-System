@@ -1,0 +1,11 @@
+cd frontend
+npm install
+npm start
+
+
+PS C:\Users\Rushi04\Desktop\demo\sweet_shop> cd frontend
+PS C:\Users\Rushi04\Desktop\demo\sweet_shop\frontend> node -v
+v24.12.0
+PS C:\Users\Rushi04\Desktop\demo\sweet_shop\frontend> npm -v
+11.6.2
+PS C:\Users\Rushi04\Desktop\demo\sweet_shop\frontend> npm install
